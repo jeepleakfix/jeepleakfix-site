@@ -151,7 +151,7 @@
     <a href="/about">About</a>
     <a href="/contact">Contact</a>
     <span class="menu-div"></span>
-    <a class="menu-shop" href="https://leakfixkit.com/">Shop Leak Fix Kits &rarr;</a>
+    <a class="menu-shop" href="https://bodyguardseal.com/pages/build-your-kit">Shop BODYGUARD Kits &rarr;</a>
     <a href="tel:+18285910302">Call / Text</a>
     <a href="https://wa.me/18285910302">WhatsApp</a>
     <span class="menu-div"></span>
@@ -202,7 +202,7 @@
 <footer><div class="row">
   <a href="/" class="brand" style="color:#fff;font-size:18px" aria-label="JeepLeakFix home">Jeep<span>Leak</span>Fix</a>
   <div style="display:flex;gap:22px;flex-wrap:wrap">
-    <a href="https://leakfixkit.com/">Leak Fix Kits</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a>
+    <a href="https://bodyguardseal.com/pages/build-your-kit">BODYGUARD Kits</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a>
   </div>
   <div>&copy; 2026 JeepLeakFix.com</div>
 </div></footer>
@@ -278,13 +278,13 @@
     // Softtop & Bestop Sunrider -> softtop variant; Hardtop & Sky One-Touch -> hardtop variant
     var soft=(roof==='Softtop'||roof==='Bestop Sunrider');
     // Product page (not a cart permalink) with their variant preselected, so they can read first.
-    function kit(handle,vh,vs){return 'https://leakfixkit.com/products/'+handle+'?variant='+(soft?vs:vh);}
-    if(m==='JK'&&d==='4') return {name:'4-Door Jeep Wrangler JKU Water Leak Fix Kit (2007\u20132018)',link:kit('4-door-jeep-leak-fix-kit','46583487430906','46583487463674')};
-    if(m==='JK'&&d==='2') return {name:'2-Door Jeep Wrangler JK Water Leak Fix Kit (2007\u20132018)',link:kit('2-door-jeep-jk-leak-fix-kit-2007-2018','46609886314746','46609886347514')};
-    if(m==='GLADIATOR') return {name:'Jeep Gladiator JT Water Leak Fix Kit (2020\u20132026)',link:kit('jeep-gladiator-jt-water-leak-fix-kit','49673826828538','49673826861306')};
-    if(m==='JL'&&d==='4') return {name:'4-Door Jeep Wrangler JLU Water Leak Fix Kit (2018\u20132026)',link:kit('wrangler-jl-gladiator-2018-2024-leak-fix-kit','46609846403322','46609846436090')};
-    if(m==='JL'&&d==='2') return {name:'2-Door Jeep Wrangler JL Water Leak Fix Kit (2018\u20132026)',link:kit('2-door-jeep-jlu-2018-2024','46583612506362','46583612539130')};
-    return {name:'Leak Fix Kit',link:'https://leakfixkit.com'};
+    function kit(handle,vh,vs){return 'https://bodyguardseal.com/products/'+handle+'?variant='+(soft?vs:vh);}
+    if(m==='JK'&&d==='4') return {name:'BODYGUARD 4-Door Jeep Wrangler JKU Body Side Seal Kit (2007\u20132018)',link:kit('4-door-jeep-leak-fix-kit','46583487430906','46583487463674')};
+    if(m==='JK'&&d==='2') return {name:'BODYGUARD 2-Door Jeep Wrangler JK Body Side Seal Kit (2007\u20132018)',link:kit('2-door-jeep-jk-leak-fix-kit-2007-2018','46609886314746','46609886347514')};
+    if(m==='GLADIATOR') return {name:'BODYGUARD Jeep Gladiator JT Body Side Seal Kit (2020\u20132026)',link:kit('jeep-gladiator-jt-water-leak-fix-kit','49673826828538','49673826861306')};
+    if(m==='JL'&&d==='4') return {name:'BODYGUARD 4-Door Jeep Wrangler JLU Body Side Seal Kit (2018\u20132026)',link:kit('wrangler-jl-gladiator-2018-2024-leak-fix-kit','46609846403322','46609846436090')};
+    if(m==='JL'&&d==='2') return {name:'BODYGUARD 2-Door Jeep Wrangler JL Body Side Seal Kit (2018\u20132026)',link:kit('2-door-jeep-jlu-2018-2024','46583612506362','46583612539130')};
+    return {name:'BODYGUARD Kit',link:'https://bodyguardseal.com/pages/build-your-kit'};
   }
   var QS={model:null,doors:null,roof:null,where:null,when:null};
   var QSTEPS=[
@@ -393,7 +393,7 @@
         var txt=c.nodeValue, frag=document.createDocumentFragment(), last=0, re=/weatherstripping/gi, m;
         while((m=re.exec(txt))){
           if(m.index>last) frag.appendChild(document.createTextNode(txt.slice(last,m.index)));
-          var a=document.createElement('a'); a.href='https://leakfixkit.com/'; a.className='ws-link';
+          var a=document.createElement('a'); a.href='https://bodyguardseal.com/pages/build-your-kit'; a.className='ws-link';
           var em=document.createElement('em'); em.textContent=m[0]; a.appendChild(em); frag.appendChild(a);
           last=m.index+m[0].length;
         }
