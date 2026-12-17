@@ -323,7 +323,7 @@ gtag('config', 'G-P2V2SH3SPG');
     <a href="/about">About</a>
     <a href="/contact">Contact</a>
     <span class="menu-div"></span>
-    <a class="menu-shop" href="https://bodyguardseal.com/pages/build-your-kit">Shop BODYGUARD Kits &rarr;</a>
+    <a class="menu-shop" href="https://bodyguardseal.com/">Shop BODYGUARD Kits &rarr;</a>
     <a href="tel:+18285910302">Call / Text</a>
     <a href="https://wa.me/18285910302">WhatsApp</a>
     <span class="menu-div"></span>
@@ -384,7 +384,7 @@ gtag('config', 'G-P2V2SH3SPG');
   </figure>
 
   <h2 class="serif">How to close the gaps that alignment alone can't</h2>
-  <p>We've designed a Wrangler / Gladiator body-side sealing system that shows Jeep owners how to seal their ride like a submarine in an afternoon. Our <a class="ws-link" href="https://bodyguardseal.com/pages/build-your-kit"><strong>body-side seal kit</strong></a> is manufactured in the USA and will finally give the door seals something to compress against instead of bare painted metal, so the gap closes for good. The result is a dry, quiet cabin.</p>
+  <p>We've designed a Wrangler / Gladiator body-side sealing system that shows Jeep owners how to seal their ride like a submarine in an afternoon. Our <a class="ws-link" href="https://bodyguardseal.com/"><strong>body-side seal kit</strong></a> is manufactured in the USA and will finally give the door seals something to compress against instead of bare painted metal, so the gap closes for good. The result is a dry, quiet cabin.</p>
 
   <div class="continue">
     <div class="cont-kick">Continue Reading</div>
@@ -399,7 +399,7 @@ gtag('config', 'G-P2V2SH3SPG');
 <!-- KIT FINDER -->
 <section class="kitfinder"><div class="col">
   <h2 class="serif">Find the fix for your exact Jeep</h2>
-  <div style="text-align:left;margin-top:14px"><a href="https://bodyguardseal.com/pages/build-your-kit?utm_source=jeepleakfix&utm_medium=referral&utm_campaign=kitfinder" style="display:inline-block;padding:16px 34px;border-radius:999px;background:#E05A1A;color:#fff;font:800 19px/1 'Barlow Condensed',Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;box-shadow:0 6px 16px rgba(224,90,26,.3)">Find my body side seal &rarr;</a></div>
+  <div style="text-align:left;margin-top:14px"><a href="https://bodyguardseal.com/?utm_source=jeepleakfix&utm_medium=referral&utm_campaign=kitfinder" style="display:inline-block;padding:16px 34px;border-radius:999px;background:#E05A1A;color:#fff;font:800 19px/1 'Barlow Condensed',Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;box-shadow:0 6px 16px rgba(224,90,26,.3)">Find my body side seal &rarr;</a></div>
 </div></section>
 
 <!-- ABOUT (compact, expandable) -->
@@ -419,7 +419,7 @@ gtag('config', 'G-P2V2SH3SPG');
       <p>But I quickly realized the seal alone wasn't enough. To make it truly work, I also needed to show exactly how I install it and include the same tools I use to get it done right. That's what turned it into the BODYGUARD Kit.</p>
       <p>What started as fixing my own Jeep has turned into helping Jeepers around the world while supporting American manufacturing.</p>
       <p>Built by a Jeeper, for Jeepers worldwide—with one goal: keep water and wind noise where they belong… outside.</p>
-      <p class="kit-note">From my garage to Jeepers worldwide. <a href="https://bodyguardseal.com/pages/build-your-kit">bodyguardseal.com</a></p>
+      <p class="kit-note">From my garage to Jeepers worldwide. <a href="https://bodyguardseal.com/">bodyguardseal.com</a></p>
     </div>
   </details>
 </section>
@@ -427,7 +427,7 @@ gtag('config', 'G-P2V2SH3SPG');
 <footer><div class="wide">
   <a href="/" class="brand" style="color:#fff;font-size:18px" aria-label="JeepLeakFix home">Jeep<span>Leak</span>Fix</a>
   <div style="display:flex;gap:22px;flex-wrap:wrap">
-    <a href="https://bodyguardseal.com/pages/build-your-kit">BODYGUARD Kits</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a>
+    <a href="https://bodyguardseal.com/">BODYGUARD Kits</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a>
   </div>
   <div>&copy; 2026 JeepLeakFix.com</div>
 </div></footer>
@@ -535,7 +535,7 @@ document.addEventListener('DOMContentLoaded', async function(){
         var txt=c.nodeValue, frag=document.createDocumentFragment(), last=0, re=/body[- ]side weatherstripping|body[- ]side seal kits?/gi, m;
         while((m=re.exec(txt))){
           if(m.index>last) frag.appendChild(document.createTextNode(txt.slice(last,m.index)));
-          var a=document.createElement('a'); a.href='https://bodyguardseal.com/pages/build-your-kit'; a.className='ws-link';
+          var a=document.createElement('a'); a.href='https://bodyguardseal.com/'; a.className='ws-link';
           var em=document.createElement('em'); em.textContent=m[0]; a.appendChild(em); frag.appendChild(a);
           last=m.index+m[0].length;
         }
@@ -632,7 +632,7 @@ document.addEventListener('DOMContentLoaded', async function(){
     if(m==='GLADIATOR') return {name:'BODYGUARD Jeep Gladiator JT Body Side Seal Kit (2020\u20132026)',link:kit('jeep-gladiator-jt-water-leak-fix-kit','49673826828538','49673826861306')};
     if(m==='JL'&&d==='4') return {name:'BODYGUARD 4-Door Jeep Wrangler JLU Body Side Seal Kit (2018\u20132026)',link:kit('wrangler-jl-gladiator-2018-2024-leak-fix-kit','46609846403322','46609846436090')};
     if(m==='JL'&&d==='2') return {name:'BODYGUARD 2-Door Jeep Wrangler JL Body Side Seal Kit (2018\u20132026)',link:kit('2-door-jeep-jlu-2018-2024','46583612506362','46583612539130')};
-    return {name:'BODYGUARD Kit',link:'https://bodyguardseal.com/pages/build-your-kit'};
+    return {name:'BODYGUARD Kit',link:'https://bodyguardseal.com/'};
   }
   var QS={model:null,doors:null,roof:null,where:null,when:null};
   var QSTEPS=[
